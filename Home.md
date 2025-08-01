@@ -1,5 +1,4 @@
 # THEROSTIA RPG WIKI
-_Working title: "Text RPG v1.0"_
 
 ---
 
